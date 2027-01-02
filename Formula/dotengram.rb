@@ -4,7 +4,7 @@ class Dotengram < Formula
   desc "Drag-and-drop local memory cartridges shared across Claude Code, Codex, OpenCode, Gemini, and Cursor"
   homepage "https://dotengram.com"
   url "https://github.com/DotEngram/dotengram/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "af6465ae619c9a4afd0ba23c0dfbbe105a332462dfb2b00b75f592a16b0747c8"
+  sha256 "c2c1ce8e58b131d14b2642cbee794c60a3b61b73a03401ba5a4b641ff85791ef"
   license "Apache-2.0"
   head "https://github.com/DotEngram/dotengram.git", branch: "main"
 
